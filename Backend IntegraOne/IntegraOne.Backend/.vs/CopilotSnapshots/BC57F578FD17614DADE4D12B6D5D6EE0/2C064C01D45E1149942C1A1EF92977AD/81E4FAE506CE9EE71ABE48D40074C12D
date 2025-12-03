@@ -1,0 +1,87 @@
+﻿using Microsoft.EntityFrameworkCore;
+using IntegraOne.Domain;
+
+namespace IntegraOne.Infrastructure;
+
+public class AppDbContext : DbContext
+{
+    public AppDbContext(DbContextOptions<AppDbContext> options) : base(options) { }
+
+    public DbSet<Company> Companies => Set<Company>();
+    public DbSet<Branch> Branches => Set<Branch>();
+    public DbSet<Product> Products => Set<Product>();
+    public DbSet<Warehouse> Warehouses => Set<Warehouse>();
+    public DbSet<Inventory> Inventories => Set<Inventory>();
+    public DbSet<Customer> Customers => Set<Customer>();
+    public DbSet<UserAccount> Users => Set<UserAccount>();
+    public DbSet<Role> Roles => Set<Role>();
+    public DbSet<Sale> Sales => Set<Sale>();
+    public DbSet<SaleLine> SaleLines => Set<SaleLine>();
+    public DbSet<SalePayment> SalePayments => Set<SalePayment>();
+    public DbSet<FelDocument> FelDocuments => Set<FelDocument>();
+
+    protected override void OnModelCreating(ModelBuilder modelBuilder)
+    {
+        // Company
+        modelBuilder.Entity<Company>().ToTable("company");
+        modelBuilder.Entity<Company>().HasMany(c => c.Branches).WithOne(b => b.Company).HasForeignKey(b => b.CompanyId);
+
+        // Branch
+        modelBuilder.Entity<Branch>().ToTable("branch");
+        modelBuilder.Entity<Branch>().HasMany(b => b.Warehouses).WithOne(w => w.Branch).HasForeignKey(w => w.BranchId);
+
+        // Product
+        modelBuilder.Entity<Product>().ToTable("product");
+        modelBuilder.Entity<Product>().HasMany(p => p.Inventories).WithOne(i => i.Product).HasForeignKey(i => i.ProductId);
+        modelBuilder.Entity<Product>().HasMany(p => p.SaleLines).WithOne(sl => sl.Product).HasForeignKey(sl => sl.ProductId);
+        modelBuilder.Entity<Product>().Property(p => p.DefaultCost).HasPrecision(18, 4);
+        modelBuilder.Entity<Product>().Property(p => p.DefaultPrice).HasPrecision(18, 4);
+
+        // Warehouse
+        modelBuilder.Entity<Warehouse>().ToTable("warehouse");
+        modelBuilder.Entity<Warehouse>().HasMany(w => w.Inventories).WithOne(i => i.Warehouse).HasForeignKey(i => i.WarehouseId);
+
+        // Inventory
+        modelBuilder.Entity<Inventory>().ToTable("inventory");
+        modelBuilder.Entity<Inventory>().HasIndex(i => new { i.ProductId, i.WarehouseId }).IsUnique();
+        modelBuilder.Entity<Inventory>().Property(i => i.AvailableQty).HasPrecision(18, 4);
+        modelBuilder.Entity<Inventory>().Property(i => i.ReservedQty).HasPrecision(18, 4);
+        modelBuilder.Entity<Inventory>().Property(i => i.LastCost).HasPrecision(18, 4);
+
+        // Customer
+        modelBuilder.Entity<Customer>().ToTable("customer");
+        modelBuilder.Entity<Customer>().HasIndex(c => c.Nit);
+        modelBuilder.Entity<Customer>().HasIndex(c => c.Cui);
+
+        // UserAccount
+        modelBuilder.Entity<UserAccount>().ToTable("user_account");
+        modelBuilder.Entity<UserAccount>().HasIndex(u => u.Username).IsUnique();
+        modelBuilder.Entity<UserAccount>().HasOne(u => u.Role).WithMany(r => r.Users).HasForeignKey(u => u.RoleId);
+
+        // Role
+        modelBuilder.Entity<Role>().ToTable("role");
+
+        // Sale
+        modelBuilder.Entity<Sale>().ToTable("sale");
+        modelBuilder.Entity<Sale>().HasIndex(s => s.ExternalId);
+        modelBuilder.Entity<Sale>().HasIndex(s => s.IsSynced);
+        modelBuilder.Entity<Sale>().HasMany(s => s.Lines).WithOne(l => l.Sale).HasForeignKey(l => l.SaleId);
+        modelBuilder.Entity<Sale>().HasMany(s => s.Payments).WithOne(p => p.Sale).HasForeignKey(p => p.SaleId);
+        modelBuilder.Entity<Sale>().HasOne(s => s.FelDocument).WithOne(fd => fd.Sale).HasForeignKey<FelDocument>(fd => fd.SaleId);
+        modelBuilder.Entity<Sale>().Property(s => s.Total).HasPrecision(18, 4);
+        modelBuilder.Entity<Sale>().Property(s => s.TaxTotal).HasPrecision(18, 4);
+
+        // SaleLine
+        modelBuilder.Entity<SaleLine>().ToTable("sale_line");
+        modelBuilder.Entity<SaleLine>().Property(l => l.Qty).HasPrecision(18, 4);
+        modelBuilder.Entity<SaleLine>().Property(l => l.UnitPrice).HasPrecision(18, 4);
+        modelBuilder.Entity<SaleLine>().Property(l => l.Discount).HasPrecision(18, 4);
+
+        // SalePayment
+        modelBuilder.Entity<SalePayment>().ToTable("sale_payment");
+        modelBuilder.Entity<SalePayment>().Property(p => p.Amount).HasPrecision(18, 4);
+
+        // FelDocument
+        modelBuilder.Entity<FelDocument>().ToTable("fel_document");
+    }
+}

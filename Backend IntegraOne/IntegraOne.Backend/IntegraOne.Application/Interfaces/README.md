@@ -1,0 +1,1 @@
+Abstractions for application services and repositories.

@@ -1,0 +1,11 @@
+C:\Users\aldoy\Desktop\IntegraOne2\Backend IntegraOne\IntegraOne.Backend\IntegraOne.Tests\bin\Debug\net10.0\IntegraOne.Tests.deps.json
+C:\Users\aldoy\Desktop\IntegraOne2\Backend IntegraOne\IntegraOne.Backend\IntegraOne.Tests\bin\Debug\net10.0\IntegraOne.Tests.dll
+C:\Users\aldoy\Desktop\IntegraOne2\Backend IntegraOne\IntegraOne.Backend\IntegraOne.Tests\bin\Debug\net10.0\IntegraOne.Tests.pdb
+C:\Users\aldoy\Desktop\IntegraOne2\Backend IntegraOne\IntegraOne.Backend\IntegraOne.Tests\obj\Debug\net10.0\IntegraOne.Tests.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aldoy\Desktop\IntegraOne2\Backend IntegraOne\IntegraOne.Backend\IntegraOne.Tests\obj\Debug\net10.0\IntegraOne.Tests.AssemblyInfoInputs.cache
+C:\Users\aldoy\Desktop\IntegraOne2\Backend IntegraOne\IntegraOne.Backend\IntegraOne.Tests\obj\Debug\net10.0\IntegraOne.Tests.AssemblyInfo.cs
+C:\Users\aldoy\Desktop\IntegraOne2\Backend IntegraOne\IntegraOne.Backend\IntegraOne.Tests\obj\Debug\net10.0\IntegraOne.Tests.csproj.CoreCompileInputs.cache
+C:\Users\aldoy\Desktop\IntegraOne2\Backend IntegraOne\IntegraOne.Backend\IntegraOne.Tests\obj\Debug\net10.0\IntegraOne.Tests.dll
+C:\Users\aldoy\Desktop\IntegraOne2\Backend IntegraOne\IntegraOne.Backend\IntegraOne.Tests\obj\Debug\net10.0\refint\IntegraOne.Tests.dll
+C:\Users\aldoy\Desktop\IntegraOne2\Backend IntegraOne\IntegraOne.Backend\IntegraOne.Tests\obj\Debug\net10.0\IntegraOne.Tests.pdb
+C:\Users\aldoy\Desktop\IntegraOne2\Backend IntegraOne\IntegraOne.Backend\IntegraOne.Tests\obj\Debug\net10.0\ref\IntegraOne.Tests.dll

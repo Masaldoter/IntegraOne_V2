@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\IntegraOne.Domain\IntegraOne.Domain.csproj" />
+    <ProjectReference Include="..\IntegraOne.Shared\IntegraOne.Shared.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,12 @@
+﻿namespace IntegraOne.Application;
+
+using IntegraOne.Domain;
+using System.Threading;
+using System.Threading.Tasks;
+
+// Application layer contract (no EF dependencies)
+public interface ICompanyService
+{
+    Task<Company> CreateAsync(Company company, CancellationToken ct = default);
+    Task<Company?> GetAsync(int id, CancellationToken ct = default);
+}

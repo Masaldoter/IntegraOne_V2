@@ -1,0 +1,366 @@
+# Alcance del Proyecto
+
+Incluye:
+
+- Facturación por Sucursal, con NIT distinto
+- Administración de una empresa que contenga múltiples sucursales
+- Soporte de uso sin Conexión a la Red
+- Responsivo para distintos dispositivos
+- Módulo de Inventario
+    - Gestión de Productos
+        - Código de barras y SKU
+        - Nombre y descripción
+        - Precio de compra y venta
+        - Unidades de medida
+        - Productos variables (tallas, colores)
+    - Marcas
+        - Registro de marcas
+        - Asignación a productos
+        - Filtrado por marca
+    - Categorías
+        - Categorías principales y subcategorías
+        - Organización jerárquica
+        - Asignación múltiple
+    - Lotes
+        - Número de lote
+        - Fecha de ingreso
+        - Trazabilidad de productos
+        - Control de inventario por lote
+    - Ubicaciones | Estanterías
+        - Asignación de ubicaciones físicas
+        - Bodega, pasillo, estante, nivel
+        - Búsqueda rápida de productos
+        - Mapeo de almacén
+    - Fechas de Caducidad
+        - Registro de fecha de vencimiento
+        - Alertas de productos próximos a vencer
+        - Control PEPS/UEPS
+        - Reportes de productos caducados
+    - Control de Existencias
+        - Inventario en tiempo real
+        - Stock mínimo y máximo
+        - Alertas de reorden
+        - Kardex de movimientos
+    - Promociones
+        - Descuentos por porcentaje o monto fijo
+        - Promociones por temporada
+        - 2x1, 3x2 y ofertas especiales
+        - Vigencia de promociones
+    - Combos
+        - Paquetes de productos
+        - Precio especial para combo
+        - Componentes del combo
+        - Control de inventario de combos
+    - Imágenes
+        - Múltiples imágenes por producto
+        - Imagen principal
+        - Galería de imágenes
+    - URL para ecommerce
+        - URLs amigables
+        - Integración con tienda en línea
+        - Sincronización de inventario
+    - Traslados entre Sucursales
+        - Solicitud de traslado
+        - Autorización de traslado
+        - Registro de salida y entrada
+        - Seguimiento de traslados en tránsito
+        - Historial de traslados
+    - Ajustes de Inventario
+        - Ajustes por merma
+        - Ajustes por diferencia física
+        - Justificación de ajustes
+        - Historial de ajustes
+    - Inventario Físico
+        - Conteo cíclico
+        - Inventario general
+        - Comparación física vs sistema
+        - Reportes de diferencias
+    - Reportes de Inventario
+        - Valorización de inventario
+        - Productos más vendidos
+        - Rotación de inventario
+        - Análisis ABC
+        - Productos sin movimiento
+- Módulo de POS
+    - Ventas
+    - Cotizaciones
+    - Crédito o Vales
+    - Entradas y Salidas
+    - Devoluciones y Reembolsos
+    - Generación de Vales (se registran en Contabilidad)
+    - Descuentos y Promociones aplicadas en venta
+    - Múltiples formas de pago
+    - Impresión de tickets y facturas
+- Módulo de Contabilidad
+    - Módulo de Compras
+        - Proveedores
+            - Registro y administración de proveedores
+            - Información fiscal y comercial
+            - Historial de compras y documentos
+    - Cuentas por Cobrar
+        - Gestión de facturas pendientes de cobro
+        - Control de pagos parciales
+        - Reportes de antigüedad de saldos
+        - Seguimiento de clientes morosos
+    - Cuentas por Pagar
+        - Registro de facturas de proveedores
+        - Control de pagos programados
+        - Gestión de fechas de vencimiento
+        - Historial de pagos realizados
+    - Libro Mayor
+        - Registro de todas las transacciones contables
+        - Balance de cuentas
+        - Asientos contables automáticos y manuales
+    - Estados Financieros
+        - Balance General
+        - Estado de Resultados
+        - Flujo de Efectivo
+        - Estado de Cambios en el Patrimonio
+    - Reportes Contables
+        - Reportes fiscales
+        - Reportes de IVA
+        - Reportes de ISR
+        - Conciliaciones bancarias
+    - Plan de Cuentas Contables
+        - Estructura contable configurada por empresa
+        - Clasificación de cuentas
+        - Control y jerarquías contables
+    - Centros de Costos
+        - Asignación de gastos por departamento o sucursal
+        - Control de costos por área
+        - Reportes por centro de costo
+    - Presupuestos
+        - Creación de presupuestos anuales o mensuales
+        - Control de ejecución presupuestaria
+        - Comparativos contra gastos reales
+    - Cierre Contable Mensual y Anual
+        - Cierre contable mensual
+        - Cierre contable anual
+        - Bloqueo de períodos y control de ajustes
+- Contabilidad
+    
+    ![image.png](image.png)
+    
+- Módulo de RRHH
+    - Gestión de Empleados
+        - Registro de datos personales
+        - Historial laboral
+        - Documentos del empleado
+        - Información de contacto de emergencia
+    - Nómina
+        - Cálculo de salarios
+        - Deducciones (IGSS, ISR)
+        - Bonificaciones y comisiones
+        - Recibos de pago
+        - Historial de pagos
+    - Control de Asistencia
+        - Registro de entradas y salidas
+        - Control de horas extras
+        - Gestión de ausencias
+        - Reportes de puntualidad
+    - Vacaciones y Permisos
+        - Solicitudes de vacaciones
+        - Días disponibles por empleado
+        - Permisos médicos
+        - Licencias especiales
+    - Evaluación de Desempeño
+        - Evaluaciones periódicas
+        - Objetivos y metas
+        - Retroalimentación
+    - Reportes de RRHH
+        - Reportes de planilla
+        - Estadísticas de personal
+        - Cumplimiento laboral
+- Módulo de Administración de Sucursales
+    - Gestión de Sucursales
+        - Registro de sucursales
+        - Información de ubicación y contacto
+        - Horarios de operación
+        - Responsable de sucursal
+    - Configuración por Sucursal
+        - Parámetros de operación
+        - Series de documentos (facturas, recibos)
+        - Impresoras y dispositivos
+        - Cajas asignadas
+    - Control de Inventario por Sucursal
+        - Stock independiente por sucursal
+        - Visualización de existencias globales
+        - Transferencias entre sucursales
+        - Políticas de reabastecimiento
+    - Ventas por Sucursal
+        - Registro de ventas individuales
+        - Metas de ventas por sucursal
+        - Comparativo de desempeño
+        - Comisiones por sucursal
+    - Personal por Sucursal
+        - Asignación de empleados
+        - Horarios de trabajo
+        - Permisos y roles por sucursal
+        - Evaluación de desempeño local
+    - Reportes Consolidados
+        - Ventas consolidadas de todas las sucursales
+        - Inventario global
+        - Rentabilidad por sucursal
+        - Análisis comparativo
+    - Datos Fiscales por Sucursal
+        - NIT distinto por sucursal
+        - Razón social
+        - Dirección fiscal
+        - Configuración de facturación FEL
+- Módulo de Caja
+    - Apertura y Cierre de Caja
+        - Registro de monto inicial
+        - Conteo de efectivo al cierre
+        - Arqueo de caja
+        - Reporte de diferencias
+    - Movimientos de Caja
+        - Entradas de efectivo
+        - Salidas de efectivo
+        - Gastos menores
+        - Justificación de movimientos
+    - Múltiples Cajas por Sucursal
+        - Asignación de cajeros
+        - Control independiente por caja
+        - Turnos de trabajo
+    - Formas de Pago
+        - Efectivo
+        - Tarjetas de crédito/débito
+        - Transferencias bancarias
+        - Cheques
+        - Vales
+    - Conciliación de Pagos
+        - Verificación de pagos con tarjeta
+        - Conciliación bancaria
+        - Reporte de comisiones
+    - Reportes de Caja
+        - Corte de caja diario
+        - Resumen de ventas por caja
+        - Historial de movimientos
+        - Auditoría de transacciones
+- Módulo de Clientes
+    - Gestión de Clientes
+        - Registro de datos personales y fiscales
+        - NIT y DPI
+        - Información de contacto
+        - Historial de compras
+    - Créditos de Clientes
+        - Límite de crédito por cliente
+        - Plazo de pago
+        - Estado de cuenta
+        - Alertas de vencimiento
+    - Programa de Lealtad
+        - Acumulación de puntos
+        - Canje de puntos
+        - Niveles de membresía
+        - Promociones exclusivas
+    - Segmentación de Clientes
+        - Clasificación por tipo
+        - Análisis de comportamiento de compra
+        - Campañas dirigidas
+    - Reportes de Clientes
+        - Clientes más frecuentes
+        - Ticket promedio por cliente
+        - Análisis de retención
+- Módulo de Reportes y Analítica
+    - Dashboard Ejecutivo
+        - Indicadores clave de desempeño (KPIs)
+        - Gráficos en tiempo real
+        - Comparativos mensuales y anuales
+    - Reportes de Ventas
+        - Ventas por período
+        - Ventas por producto
+        - Ventas por sucursal
+        - Ventas por vendedor
+        - Análisis de tendencias
+    - Reportes Financieros
+        - Rentabilidad por producto
+        - Márgenes de ganancia
+        - Flujo de caja proyectado
+        - Análisis de costos
+    - Reportes Personalizados
+        - Constructor de reportes
+        - Filtros avanzados
+        - Exportación a Excel y PDF
+        - Reportes programados
+    - 
+    
+    ![image.png](image%201.png)
+    
+- Módulo de Configuración y Seguridad
+    - Gestión de Usuarios
+        - Creación de usuarios
+        - Roles y permisos
+        - Control de acceso por módulo
+        - Historial de actividad
+    - Auditoría del Sistema
+        - Registro de todas las operaciones
+        - Trazabilidad de cambios
+        - Reportes de auditoría
+    - Respaldos y Recuperación
+        - Respaldos automáticos
+        - Restauración de datos
+        - Sincronización en la nube
+    - Configuración General
+        - Parámetros del sistema
+        - Moneda y formato de números
+        - Configuración fiscal
+        - Integración FEL
+- Módulo de E-commerce
+    - Tienda en Línea
+        - Catálogo de productos online
+        - Carrito de compras
+        - Proceso de checkout
+        - Páginas de producto personalizables
+        - Búsqueda y filtros avanzados
+    - Gestión de Pedidos Online
+        - Recepción automática de pedidos
+        - Estados de pedido (pendiente, procesando, enviado, entregado)
+        - Notificaciones por email y SMS
+        - Historial de pedidos del cliente
+    - Sincronización de Inventario
+        - Actualización automática de existencias
+        - Disponibilidad por sucursal
+        - Alertas de productos agotados
+        - Reserva de productos
+    - Pagos en Línea
+        - Integración con pasarelas de pago (Visanet, BAC, Banrural)
+        - Múltiples métodos de pago
+        - Pago contra entrega
+        - Seguridad PCI DSS
+    - Gestión de Envíos
+        - Cálculo automático de costos de envío
+        - Integración con servicios de mensajería
+        - Seguimiento de paquetes
+        - Zonas de entrega
+        - Retiro en sucursal
+    - Clientes Web
+        - Registro y login de clientes
+        - Perfil de usuario
+        - Lista de deseos
+        - Direcciones de envío guardadas
+    - Promociones y Descuentos Online
+        - Códigos de cupón
+        - Descuentos por cantidad
+        - Ofertas flash
+        - Envío gratis
+    - SEO y Marketing Digital
+        - URLs amigables
+        - Meta tags y descripciones
+        - Integración con Google Analytics
+        - Pixel de Facebook
+    - Facturación Electrónica FEL
+        - Generación automática de facturas para compras online
+        - Envío de factura por correo electrónico
+    - Reportes de E-commerce
+        - Ventas online vs presenciales
+        - Productos más vendidos online
+        - Tasa de conversión
+        - Análisis de abandono de carrito
+        - Comportamiento de clientes web
+
+No incluye:
+
+- Gestión de Producción o Manufactura
+- Integración con plataformas de terceros (más allá de FEL)
+- Gestión de Proyectos
+- CRM avanzado con automatización de marketing
