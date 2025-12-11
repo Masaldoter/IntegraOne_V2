@@ -2,29 +2,34 @@ using IntegraOne.Infrastructure;
 using IntegraOne.Infrastructure.Services;
 using IntegraOne.Application;
 using Microsoft.EntityFrameworkCore;
+using FluentValidation.AspNetCore;
 
 var builder = WebApplication.CreateBuilder(args);
 
 builder.Services.AddControllers();
-builder.Services.AddOpenApi();
+builder.Services.AddEndpointsApiExplorer();
+builder.Services.AddSwaggerGen();
+builder.Services.AddFluentValidationAutoValidation();
 
-var connectionString = builder.Configuration.GetConnectionString("DefaultConnection")
-    ?? "Server=localhost;Database=IntegraOneV2;Trusted_Connection=True;TrustServerCertificate=True;";
+// Force IPv4 localhost to avoid pg_hba IPv6 issues and ensure username casing
+var connectionString = "Host=localhost;Database=IntegraOneV2;Username=IntegraOne_user;Password=260618";
 
 builder.Services.AddDbContext<AppDbContext>(opt =>
-    opt.UseSqlServer(connectionString));
+    opt.UseNpgsql(connectionString));
 
 builder.Services.AddScoped<ICompanyService, CompanyService>();
 
 var app = builder.Build();
 
-if (app.Environment.IsDevelopment())
+// Apply database migrations automatically on startup
+using (var scope = app.Services.CreateScope())
 {
-    app.MapOpenApi();
+    var db = scope.ServiceProvider.GetRequiredService<AppDbContext>();
+    db.Database.Migrate();
 }
 
-// Nota: la migración de base de datos no se ejecuta automáticamente para evitar fallos
-// en entornos sin SQL Server o con cambios pendientes de modelo.
+app.UseSwagger();
+app.UseSwaggerUI();
 
 app.UseHttpsRedirection();
 app.UseAuthorization();

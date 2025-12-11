@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Domain\\IntegraOne.Domain.csproj",
+      "projectUniqueName": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\IntegraOne_V2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Domain\\IntegraOne.Domain.csproj",
       "projectName": "IntegraOne.Domain",
-      "projectPath": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Domain\\IntegraOne.Domain.csproj",
+      "projectPath": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\IntegraOne_V2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Domain\\IntegraOne.Domain.csproj",
       "packagesPath": "C:\\Users\\aldoy\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Domain\\obj\\",
+      "outputPath": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\IntegraOne_V2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Domain\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

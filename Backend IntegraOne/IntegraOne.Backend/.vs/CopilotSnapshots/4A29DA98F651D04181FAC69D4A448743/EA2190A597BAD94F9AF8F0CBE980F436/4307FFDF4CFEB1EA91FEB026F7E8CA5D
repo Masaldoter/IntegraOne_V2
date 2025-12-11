@@ -1,0 +1,57 @@
+﻿using IntegraOne.Infrastructure;
+using IntegraOne.Infrastructure.Services;
+using IntegraOne.Application;
+using Microsoft.EntityFrameworkCore;
+using FluentValidation.AspNetCore;
+
+var builder = WebApplication.CreateBuilder(args);
+
+builder.Services.AddControllers();
+builder.Services.AddEndpointsApiExplorer();
+builder.Services.AddSwaggerGen();
+builder.Services.AddFluentValidationAutoValidation();
+// CORS para frontend Flutter web/desktop
+builder.Services.AddCors(options =>
+{
+    options.AddPolicy("FrontendPolicy", policy =>
+    {
+        policy.WithOrigins(
+                "http://localhost:8080", // Flutter web default dev
+                "http://localhost:3000", // alternativa
+                "http://127.0.0.1:8080")
+              .AllowAnyHeader()
+              .AllowAnyMethod();
+    });
+});
+
+var connectionString = builder.Configuration.GetConnectionString("DefaultConnection")
+    ?? "Server=localhost;Database=IntegraOneV2;Trusted_Connection=True;TrustServerCertificate=True;";
+
+var useInMemory = builder.Configuration.GetValue<bool>("UseInMemoryDatabase");
+builder.Services.AddDbContext<AppDbContext>(opt =>
+{
+    if (useInMemory)
+        opt.UseInMemoryDatabase("IntegraOneTestDb");
+    else
+        opt.UseSqlServer(connectionString);
+});
+
+builder.Services.AddScoped<ICompanyService, CompanyService>();
+
+var app = builder.Build();
+
+if (app.Environment.IsDevelopment())
+{
+    app.UseSwagger();
+    app.UseSwaggerUI();
+}
+
+// Nota: la migración de base de datos no se ejecuta automáticamente para evitar fallos
+// en entornos sin SQL Server o con cambios pendientes de modelo.
+
+app.UseHttpsRedirection();
+app.UseCors("FrontendPolicy");
+app.UseAuthorization();
+app.MapControllers();
+
+app.Run();

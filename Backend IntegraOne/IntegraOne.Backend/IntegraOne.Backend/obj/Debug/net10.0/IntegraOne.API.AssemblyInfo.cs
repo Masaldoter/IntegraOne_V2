@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("IntegraOne.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+367e5c24bff3d12fb65a98e4f5308c822eeb1beb")]
 [assembly: System.Reflection.AssemblyProductAttribute("IntegraOne.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("IntegraOne.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

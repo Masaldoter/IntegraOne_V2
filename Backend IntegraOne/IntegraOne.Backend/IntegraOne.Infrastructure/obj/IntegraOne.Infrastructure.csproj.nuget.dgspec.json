@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Infrastructure\\IntegraOne.Infrastructure.csproj": {}
+    "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\IntegraOne_V2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Infrastructure\\IntegraOne.Infrastructure.csproj": {}
   },
   "projects": {
-    "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Application\\IntegraOne.Application.csproj": {
+    "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\IntegraOne_V2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Application\\IntegraOne.Application.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Application\\IntegraOne.Application.csproj",
+        "projectUniqueName": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\IntegraOne_V2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Application\\IntegraOne.Application.csproj",
         "projectName": "IntegraOne.Application",
-        "projectPath": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Application\\IntegraOne.Application.csproj",
+        "projectPath": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\IntegraOne_V2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Application\\IntegraOne.Application.csproj",
         "packagesPath": "C:\\Users\\aldoy\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Application\\obj\\",
+        "outputPath": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\IntegraOne_V2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Application\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -33,11 +33,11 @@
           "net10.0": {
             "targetAlias": "net10.0",
             "projectReferences": {
-              "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Domain\\IntegraOne.Domain.csproj": {
-                "projectPath": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Domain\\IntegraOne.Domain.csproj"
+              "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\IntegraOne_V2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Domain\\IntegraOne.Domain.csproj": {
+                "projectPath": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\IntegraOne_V2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Domain\\IntegraOne.Domain.csproj"
               },
-              "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Shared\\IntegraOne.Shared.csproj": {
-                "projectPath": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Shared\\IntegraOne.Shared.csproj"
+              "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\IntegraOne_V2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Shared\\IntegraOne.Shared.csproj": {
+                "projectPath": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\IntegraOne_V2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Shared\\IntegraOne.Shared.csproj"
               }
             }
           }
@@ -57,6 +57,12 @@
       "frameworks": {
         "net10.0": {
           "targetAlias": "net10.0",
+          "dependencies": {
+            "FluentValidation": {
+              "target": "Package",
+              "version": "[11.9.2, )"
+            }
+          },
           "imports": [
             "net461",
             "net462",
@@ -351,14 +357,14 @@
         }
       }
     },
-    "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Domain\\IntegraOne.Domain.csproj": {
+    "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\IntegraOne_V2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Domain\\IntegraOne.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Domain\\IntegraOne.Domain.csproj",
+        "projectUniqueName": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\IntegraOne_V2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Domain\\IntegraOne.Domain.csproj",
         "projectName": "IntegraOne.Domain",
-        "projectPath": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Domain\\IntegraOne.Domain.csproj",
+        "projectPath": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\IntegraOne_V2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Domain\\IntegraOne.Domain.csproj",
         "packagesPath": "C:\\Users\\aldoy\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Domain\\obj\\",
+        "outputPath": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\IntegraOne_V2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Domain\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -691,14 +697,14 @@
         }
       }
     },
-    "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Infrastructure\\IntegraOne.Infrastructure.csproj": {
+    "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\IntegraOne_V2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Infrastructure\\IntegraOne.Infrastructure.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Infrastructure\\IntegraOne.Infrastructure.csproj",
+        "projectUniqueName": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\IntegraOne_V2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Infrastructure\\IntegraOne.Infrastructure.csproj",
         "projectName": "IntegraOne.Infrastructure",
-        "projectPath": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Infrastructure\\IntegraOne.Infrastructure.csproj",
+        "projectPath": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\IntegraOne_V2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Infrastructure\\IntegraOne.Infrastructure.csproj",
         "packagesPath": "C:\\Users\\aldoy\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Infrastructure\\obj\\",
+        "outputPath": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\IntegraOne_V2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Infrastructure\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -720,14 +726,14 @@
           "net10.0": {
             "targetAlias": "net10.0",
             "projectReferences": {
-              "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Application\\IntegraOne.Application.csproj": {
-                "projectPath": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Application\\IntegraOne.Application.csproj"
+              "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\IntegraOne_V2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Application\\IntegraOne.Application.csproj": {
+                "projectPath": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\IntegraOne_V2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Application\\IntegraOne.Application.csproj"
               },
-              "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Domain\\IntegraOne.Domain.csproj": {
-                "projectPath": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Domain\\IntegraOne.Domain.csproj"
+              "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\IntegraOne_V2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Domain\\IntegraOne.Domain.csproj": {
+                "projectPath": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\IntegraOne_V2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Domain\\IntegraOne.Domain.csproj"
               },
-              "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Shared\\IntegraOne.Shared.csproj": {
-                "projectPath": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Shared\\IntegraOne.Shared.csproj"
+              "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\IntegraOne_V2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Shared\\IntegraOne.Shared.csproj": {
+                "projectPath": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\IntegraOne_V2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Shared\\IntegraOne.Shared.csproj"
               }
             }
           }
@@ -762,13 +768,13 @@
               "target": "Package",
               "version": "[9.0.0, )"
             },
-            "Microsoft.EntityFrameworkCore.SqlServer": {
-              "target": "Package",
-              "version": "[9.0.0, )"
-            },
             "Microsoft.EntityFrameworkCore.Tools": {
               "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
               "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.0, )"
+            },
+            "Npgsql.EntityFrameworkCore.PostgreSQL": {
               "target": "Package",
               "version": "[9.0.0, )"
             }
@@ -1067,14 +1073,14 @@
         }
       }
     },
-    "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Shared\\IntegraOne.Shared.csproj": {
+    "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\IntegraOne_V2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Shared\\IntegraOne.Shared.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Shared\\IntegraOne.Shared.csproj",
+        "projectUniqueName": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\IntegraOne_V2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Shared\\IntegraOne.Shared.csproj",
         "projectName": "IntegraOne.Shared",
-        "projectPath": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Shared\\IntegraOne.Shared.csproj",
+        "projectPath": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\IntegraOne_V2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Shared\\IntegraOne.Shared.csproj",
         "packagesPath": "C:\\Users\\aldoy\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Shared\\obj\\",
+        "outputPath": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\IntegraOne_V2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Shared\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
