@@ -1,0 +1,703 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C8B9D2D0-FB30-ADC0-8BF7-532C9F49FC2B}|IntegraOne.Infrastructure\\IntegraOne.Infrastructure.csproj|c:\\users\\aldoy\\desktop\\integraone2\\backend integraone\\integraone.backend\\integraone.infrastructure\\persistence\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8B9D2D0-FB30-ADC0-8BF7-532C9F49FC2B}|IntegraOne.Infrastructure\\IntegraOne.Infrastructure.csproj|solutionrelative:integraone.infrastructure\\persistence\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8B9D2D0-FB30-ADC0-8BF7-532C9F49FC2B}|IntegraOne.Infrastructure\\IntegraOne.Infrastructure.csproj|c:\\users\\aldoy\\desktop\\integraone2\\backend integraone\\integraone.backend\\integraone.infrastructure\\persistence\\migrations\\20251202071520_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8B9D2D0-FB30-ADC0-8BF7-532C9F49FC2B}|IntegraOne.Infrastructure\\IntegraOne.Infrastructure.csproj|solutionrelative:integraone.infrastructure\\persistence\\migrations\\20251202071520_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8B9D2D0-FB30-ADC0-8BF7-532C9F49FC2B}|IntegraOne.Infrastructure\\IntegraOne.Infrastructure.csproj|c:\\users\\aldoy\\desktop\\integraone2\\backend integraone\\integraone.backend\\integraone.infrastructure\\integraone.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{C8B9D2D0-FB30-ADC0-8BF7-532C9F49FC2B}|IntegraOne.Infrastructure\\IntegraOne.Infrastructure.csproj|solutionrelative:integraone.infrastructure\\integraone.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EDF3EAE-B897-DF6A-4DC8-98005612C987}|IntegraOne.Backend\\IntegraOne.API.csproj|c:\\users\\aldoy\\desktop\\integraone2\\backend integraone\\integraone.backend\\integraone.backend\\integraone.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3EDF3EAE-B897-DF6A-4DC8-98005612C987}|IntegraOne.Backend\\IntegraOne.API.csproj|solutionrelative:integraone.backend\\integraone.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{293BD2DB-B8C4-9032-51F7-20486AE62EF3}|IntegraOne.Tests\\IntegraOne.Tests.csproj|c:\\users\\aldoy\\desktop\\integraone2\\backend integraone\\integraone.backend\\integraone.tests\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{293BD2DB-B8C4-9032-51F7-20486AE62EF3}|IntegraOne.Tests\\IntegraOne.Tests.csproj|solutionrelative:integraone.tests\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{257359F6-9A1C-4706-C75E-602AF6C06DE8}|IntegraOne.Shared\\IntegraOne.Shared.csproj|c:\\users\\aldoy\\desktop\\integraone2\\backend integraone\\integraone.backend\\integraone.shared\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{257359F6-9A1C-4706-C75E-602AF6C06DE8}|IntegraOne.Shared\\IntegraOne.Shared.csproj|solutionrelative:integraone.shared\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8B9D2D0-FB30-ADC0-8BF7-532C9F49FC2B}|IntegraOne.Infrastructure\\IntegraOne.Infrastructure.csproj|c:\\users\\aldoy\\desktop\\integraone2\\backend integraone\\integraone.backend\\integraone.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8B9D2D0-FB30-ADC0-8BF7-532C9F49FC2B}|IntegraOne.Infrastructure\\IntegraOne.Infrastructure.csproj|solutionrelative:integraone.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11BDEF7F-D2B8-5D8A-FC5A-371BA5D25DFF}|IntegraOne.Domain\\IntegraOne.Domain.csproj|c:\\users\\aldoy\\desktop\\integraone2\\backend integraone\\integraone.backend\\integraone.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11BDEF7F-D2B8-5D8A-FC5A-371BA5D25DFF}|IntegraOne.Domain\\IntegraOne.Domain.csproj|solutionrelative:integraone.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6301FAAE-9D8F-CC4F-2471-18A142833654}|IntegraOne.Application\\IntegraOne.Application.csproj|c:\\users\\aldoy\\desktop\\integraone2\\backend integraone\\integraone.backend\\integraone.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6301FAAE-9D8F-CC4F-2471-18A142833654}|IntegraOne.Application\\IntegraOne.Application.csproj|solutionrelative:integraone.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6301FAAE-9D8F-CC4F-2471-18A142833654}|IntegraOne.Application\\IntegraOne.Application.csproj|c:\\users\\aldoy\\desktop\\integraone2\\backend integraone\\integraone.backend\\integraone.application\\integraone.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{6301FAAE-9D8F-CC4F-2471-18A142833654}|IntegraOne.Application\\IntegraOne.Application.csproj|solutionrelative:integraone.application\\integraone.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EDF3EAE-B897-DF6A-4DC8-98005612C987}|IntegraOne.Backend\\IntegraOne.API.csproj|c:\\users\\aldoy\\desktop\\integraone2\\backend integraone\\integraone.backend\\integraone.backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EDF3EAE-B897-DF6A-4DC8-98005612C987}|IntegraOne.Backend\\IntegraOne.API.csproj|solutionrelative:integraone.backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EDF3EAE-B897-DF6A-4DC8-98005612C987}|IntegraOne.Backend\\IntegraOne.API.csproj|c:\\users\\aldoy\\desktop\\integraone2\\backend integraone\\integraone.backend\\integraone.backend\\controllers\\companiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EDF3EAE-B897-DF6A-4DC8-98005612C987}|IntegraOne.Backend\\IntegraOne.API.csproj|solutionrelative:integraone.backend\\controllers\\companiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8B9D2D0-FB30-ADC0-8BF7-532C9F49FC2B}|IntegraOne.Infrastructure\\IntegraOne.Infrastructure.csproj|c:\\users\\aldoy\\desktop\\integraone2\\backend integraone\\integraone.backend\\integraone.infrastructure\\services\\companyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8B9D2D0-FB30-ADC0-8BF7-532C9F49FC2B}|IntegraOne.Infrastructure\\IntegraOne.Infrastructure.csproj|solutionrelative:integraone.infrastructure\\services\\companyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.API\\Controllers\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:IntegraOne.API\\Controllers\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.API\\Middlewares\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:IntegraOne.API\\Middlewares\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.API\\Extensions\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:IntegraOne.API\\Extensions\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.API\\Filters\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:IntegraOne.API\\Filters\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.API\\Mappings\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:IntegraOne.API\\Mappings\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6301FAAE-9D8F-CC4F-2471-18A142833654}|IntegraOne.Application\\IntegraOne.Application.csproj|c:\\users\\aldoy\\desktop\\integraone2\\backend integraone\\integraone.backend\\integraone.application\\interfaces\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{6301FAAE-9D8F-CC4F-2471-18A142833654}|IntegraOne.Application\\IntegraOne.Application.csproj|solutionrelative:integraone.application\\interfaces\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6301FAAE-9D8F-CC4F-2471-18A142833654}|IntegraOne.Application\\IntegraOne.Application.csproj|c:\\users\\aldoy\\desktop\\integraone2\\backend integraone\\integraone.backend\\integraone.application\\dtos\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{6301FAAE-9D8F-CC4F-2471-18A142833654}|IntegraOne.Application\\IntegraOne.Application.csproj|solutionrelative:integraone.application\\dtos\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6301FAAE-9D8F-CC4F-2471-18A142833654}|IntegraOne.Application\\IntegraOne.Application.csproj|c:\\users\\aldoy\\desktop\\integraone2\\backend integraone\\integraone.backend\\integraone.application\\features\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{6301FAAE-9D8F-CC4F-2471-18A142833654}|IntegraOne.Application\\IntegraOne.Application.csproj|solutionrelative:integraone.application\\features\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6301FAAE-9D8F-CC4F-2471-18A142833654}|IntegraOne.Application\\IntegraOne.Application.csproj|c:\\users\\aldoy\\desktop\\integraone2\\backend integraone\\integraone.backend\\integraone.application\\features\\ventas\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{6301FAAE-9D8F-CC4F-2471-18A142833654}|IntegraOne.Application\\IntegraOne.Application.csproj|solutionrelative:integraone.application\\features\\ventas\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6301FAAE-9D8F-CC4F-2471-18A142833654}|IntegraOne.Application\\IntegraOne.Application.csproj|c:\\users\\aldoy\\desktop\\integraone2\\backend integraone\\integraone.backend\\integraone.application\\features\\inventario\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{6301FAAE-9D8F-CC4F-2471-18A142833654}|IntegraOne.Application\\IntegraOne.Application.csproj|solutionrelative:integraone.application\\features\\inventario\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6301FAAE-9D8F-CC4F-2471-18A142833654}|IntegraOne.Application\\IntegraOne.Application.csproj|c:\\users\\aldoy\\desktop\\integraone2\\backend integraone\\integraone.backend\\integraone.application\\features\\compras\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{6301FAAE-9D8F-CC4F-2471-18A142833654}|IntegraOne.Application\\IntegraOne.Application.csproj|solutionrelative:integraone.application\\features\\compras\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6301FAAE-9D8F-CC4F-2471-18A142833654}|IntegraOne.Application\\IntegraOne.Application.csproj|c:\\users\\aldoy\\desktop\\integraone2\\backend integraone\\integraone.backend\\integraone.application\\features\\contabilidad\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{6301FAAE-9D8F-CC4F-2471-18A142833654}|IntegraOne.Application\\IntegraOne.Application.csproj|solutionrelative:integraone.application\\features\\contabilidad\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6301FAAE-9D8F-CC4F-2471-18A142833654}|IntegraOne.Application\\IntegraOne.Application.csproj|c:\\users\\aldoy\\desktop\\integraone2\\backend integraone\\integraone.backend\\integraone.application\\features\\rrhh\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{6301FAAE-9D8F-CC4F-2471-18A142833654}|IntegraOne.Application\\IntegraOne.Application.csproj|solutionrelative:integraone.application\\features\\rrhh\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6301FAAE-9D8F-CC4F-2471-18A142833654}|IntegraOne.Application\\IntegraOne.Application.csproj|c:\\users\\aldoy\\desktop\\integraone2\\backend integraone\\integraone.backend\\integraone.application\\features\\sucursales\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{6301FAAE-9D8F-CC4F-2471-18A142833654}|IntegraOne.Application\\IntegraOne.Application.csproj|solutionrelative:integraone.application\\features\\sucursales\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6301FAAE-9D8F-CC4F-2471-18A142833654}|IntegraOne.Application\\IntegraOne.Application.csproj|c:\\users\\aldoy\\desktop\\integraone2\\backend integraone\\integraone.backend\\integraone.application\\validators\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{6301FAAE-9D8F-CC4F-2471-18A142833654}|IntegraOne.Application\\IntegraOne.Application.csproj|solutionrelative:integraone.application\\validators\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11BDEF7F-D2B8-5D8A-FC5A-371BA5D25DFF}|IntegraOne.Domain\\IntegraOne.Domain.csproj|c:\\users\\aldoy\\desktop\\integraone2\\backend integraone\\integraone.backend\\integraone.domain\\entities\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{11BDEF7F-D2B8-5D8A-FC5A-371BA5D25DFF}|IntegraOne.Domain\\IntegraOne.Domain.csproj|solutionrelative:integraone.domain\\entities\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11BDEF7F-D2B8-5D8A-FC5A-371BA5D25DFF}|IntegraOne.Domain\\IntegraOne.Domain.csproj|c:\\users\\aldoy\\desktop\\integraone2\\backend integraone\\integraone.backend\\integraone.domain\\enums\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{11BDEF7F-D2B8-5D8A-FC5A-371BA5D25DFF}|IntegraOne.Domain\\IntegraOne.Domain.csproj|solutionrelative:integraone.domain\\enums\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11BDEF7F-D2B8-5D8A-FC5A-371BA5D25DFF}|IntegraOne.Domain\\IntegraOne.Domain.csproj|c:\\users\\aldoy\\desktop\\integraone2\\backend integraone\\integraone.backend\\integraone.domain\\valueobjects\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{11BDEF7F-D2B8-5D8A-FC5A-371BA5D25DFF}|IntegraOne.Domain\\IntegraOne.Domain.csproj|solutionrelative:integraone.domain\\valueobjects\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11BDEF7F-D2B8-5D8A-FC5A-371BA5D25DFF}|IntegraOne.Domain\\IntegraOne.Domain.csproj|c:\\users\\aldoy\\desktop\\integraone2\\backend integraone\\integraone.backend\\integraone.domain\\events\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{11BDEF7F-D2B8-5D8A-FC5A-371BA5D25DFF}|IntegraOne.Domain\\IntegraOne.Domain.csproj|solutionrelative:integraone.domain\\events\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8B9D2D0-FB30-ADC0-8BF7-532C9F49FC2B}|IntegraOne.Infrastructure\\IntegraOne.Infrastructure.csproj|c:\\users\\aldoy\\desktop\\integraone2\\backend integraone\\integraone.backend\\integraone.infrastructure\\persistence\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{C8B9D2D0-FB30-ADC0-8BF7-532C9F49FC2B}|IntegraOne.Infrastructure\\IntegraOne.Infrastructure.csproj|solutionrelative:integraone.infrastructure\\persistence\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8B9D2D0-FB30-ADC0-8BF7-532C9F49FC2B}|IntegraOne.Infrastructure\\IntegraOne.Infrastructure.csproj|c:\\users\\aldoy\\desktop\\integraone2\\backend integraone\\integraone.backend\\integraone.infrastructure\\repositories\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{C8B9D2D0-FB30-ADC0-8BF7-532C9F49FC2B}|IntegraOne.Infrastructure\\IntegraOne.Infrastructure.csproj|solutionrelative:integraone.infrastructure\\repositories\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8B9D2D0-FB30-ADC0-8BF7-532C9F49FC2B}|IntegraOne.Infrastructure\\IntegraOne.Infrastructure.csproj|c:\\users\\aldoy\\desktop\\integraone2\\backend integraone\\integraone.backend\\integraone.infrastructure\\external\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{C8B9D2D0-FB30-ADC0-8BF7-532C9F49FC2B}|IntegraOne.Infrastructure\\IntegraOne.Infrastructure.csproj|solutionrelative:integraone.infrastructure\\external\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8B9D2D0-FB30-ADC0-8BF7-532C9F49FC2B}|IntegraOne.Infrastructure\\IntegraOne.Infrastructure.csproj|c:\\users\\aldoy\\desktop\\integraone2\\backend integraone\\integraone.backend\\integraone.infrastructure\\services\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{C8B9D2D0-FB30-ADC0-8BF7-532C9F49FC2B}|IntegraOne.Infrastructure\\IntegraOne.Infrastructure.csproj|solutionrelative:integraone.infrastructure\\services\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8B9D2D0-FB30-ADC0-8BF7-532C9F49FC2B}|IntegraOne.Infrastructure\\IntegraOne.Infrastructure.csproj|c:\\users\\aldoy\\desktop\\integraone2\\backend integraone\\integraone.backend\\integraone.infrastructure\\mappings\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{C8B9D2D0-FB30-ADC0-8BF7-532C9F49FC2B}|IntegraOne.Infrastructure\\IntegraOne.Infrastructure.csproj|solutionrelative:integraone.infrastructure\\mappings\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\.config\\dotnet-tools.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:.config\\dotnet-tools.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EDF3EAE-B897-DF6A-4DC8-98005612C987}|IntegraOne.Backend\\IntegraOne.API.csproj|c:\\users\\aldoy\\desktop\\integraone2\\backend integraone\\integraone.backend\\integraone.backend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3EDF3EAE-B897-DF6A-4DC8-98005612C987}|IntegraOne.Backend\\IntegraOne.API.csproj|solutionrelative:integraone.backend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EDF3EAE-B897-DF6A-4DC8-98005612C987}|IntegraOne.Backend\\IntegraOne.API.csproj|c:\\users\\aldoy\\desktop\\integraone2\\backend integraone\\integraone.backend\\integraone.backend\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3EDF3EAE-B897-DF6A-4DC8-98005612C987}|IntegraOne.Backend\\IntegraOne.API.csproj|solutionrelative:integraone.backend\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "20251202071520_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Infrastructure\\Persistence\\Migrations\\20251202071520_InitialCreate.cs",
+              "RelativeDocumentMoniker": "IntegraOne.Infrastructure\\Persistence\\Migrations\\20251202071520_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Infrastructure\\Persistence\\Migrations\\20251202071520_InitialCreate.cs",
+              "RelativeToolTip": "IntegraOne.Infrastructure\\Persistence\\Migrations\\20251202071520_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T07:20:15.36Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Infrastructure\\Persistence\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "IntegraOne.Infrastructure\\Persistence\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Infrastructure\\Persistence\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeToolTip": "IntegraOne.Infrastructure\\Persistence\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T07:20:13.88Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Backend\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "IntegraOne.Backend\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Backend\\appsettings.Development.json",
+              "RelativeToolTip": "IntegraOne.Backend\\appsettings.Development.json",
+              "ViewState": "AgIAAAgAAAAAAAAAAABRwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-02T07:14:49.257Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Backend\\appsettings.json",
+              "RelativeDocumentMoniker": "IntegraOne.Backend\\appsettings.json",
+              "ToolTip": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Backend\\appsettings.json",
+              "RelativeToolTip": "IntegraOne.Backend\\appsettings.json",
+              "ViewState": "AgIAAAkAAAAAAAAAAABRwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-02T07:10:17.835Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "dotnet-tools.json",
+              "DocumentMoniker": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\.config\\dotnet-tools.json",
+              "RelativeDocumentMoniker": ".config\\dotnet-tools.json",
+              "ToolTip": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\.config\\dotnet-tools.json",
+              "RelativeToolTip": ".config\\dotnet-tools.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-02T07:10:07.142Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Infrastructure\\External\\README.md",
+              "RelativeDocumentMoniker": "IntegraOne.Infrastructure\\External\\README.md",
+              "ToolTip": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Infrastructure\\External\\README.md",
+              "RelativeToolTip": "IntegraOne.Infrastructure\\External\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-12-02T06:19:32.055Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Infrastructure\\Repositories\\README.md",
+              "RelativeDocumentMoniker": "IntegraOne.Infrastructure\\Repositories\\README.md",
+              "ToolTip": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Infrastructure\\Repositories\\README.md",
+              "RelativeToolTip": "IntegraOne.Infrastructure\\Repositories\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-12-02T06:19:30.494Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Infrastructure\\Persistence\\README.md",
+              "RelativeDocumentMoniker": "IntegraOne.Infrastructure\\Persistence\\README.md",
+              "ToolTip": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Infrastructure\\Persistence\\README.md",
+              "RelativeToolTip": "IntegraOne.Infrastructure\\Persistence\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-12-02T06:19:25.113Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Domain\\Events\\README.md",
+              "RelativeDocumentMoniker": "IntegraOne.Domain\\Events\\README.md",
+              "ToolTip": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Domain\\Events\\README.md",
+              "RelativeToolTip": "IntegraOne.Domain\\Events\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-12-02T06:19:21.13Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Domain\\ValueObjects\\README.md",
+              "RelativeDocumentMoniker": "IntegraOne.Domain\\ValueObjects\\README.md",
+              "ToolTip": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Domain\\ValueObjects\\README.md",
+              "RelativeToolTip": "IntegraOne.Domain\\ValueObjects\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-12-02T06:19:18.001Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Domain\\Enums\\README.md",
+              "RelativeDocumentMoniker": "IntegraOne.Domain\\Enums\\README.md",
+              "ToolTip": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Domain\\Enums\\README.md",
+              "RelativeToolTip": "IntegraOne.Domain\\Enums\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-12-02T06:19:16.011Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Domain\\Entities\\README.md",
+              "RelativeDocumentMoniker": "IntegraOne.Domain\\Entities\\README.md",
+              "ToolTip": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Domain\\Entities\\README.md",
+              "RelativeToolTip": "IntegraOne.Domain\\Entities\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-12-02T06:19:11.849Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Application\\Validators\\README.md",
+              "RelativeDocumentMoniker": "IntegraOne.Application\\Validators\\README.md",
+              "ToolTip": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Application\\Validators\\README.md",
+              "RelativeToolTip": "IntegraOne.Application\\Validators\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-12-02T06:19:09.566Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IntegraOne.API",
+              "DocumentMoniker": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Backend\\IntegraOne.API.csproj",
+              "RelativeDocumentMoniker": "IntegraOne.Backend\\IntegraOne.API.csproj",
+              "ToolTip": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Backend\\IntegraOne.API.csproj",
+              "RelativeToolTip": "IntegraOne.Backend\\IntegraOne.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-02T06:00:30.635Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IntegraOne.Infrastructure",
+              "DocumentMoniker": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Infrastructure\\IntegraOne.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "IntegraOne.Infrastructure\\IntegraOne.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Infrastructure\\IntegraOne.Infrastructure.csproj",
+              "RelativeToolTip": "IntegraOne.Infrastructure\\IntegraOne.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-02T06:04:42.985Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Infrastructure\\Services\\README.md",
+              "RelativeDocumentMoniker": "IntegraOne.Infrastructure\\Services\\README.md",
+              "ToolTip": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Infrastructure\\Services\\README.md",
+              "RelativeToolTip": "IntegraOne.Infrastructure\\Services\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-12-02T06:19:34.049Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Infrastructure\\Mappings\\README.md",
+              "RelativeDocumentMoniker": "IntegraOne.Infrastructure\\Mappings\\README.md",
+              "ToolTip": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Infrastructure\\Mappings\\README.md",
+              "RelativeToolTip": "IntegraOne.Infrastructure\\Mappings\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-12-02T06:19:35.535Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Application\\Features\\Sucursales\\README.md",
+              "RelativeDocumentMoniker": "IntegraOne.Application\\Features\\Sucursales\\README.md",
+              "ToolTip": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Application\\Features\\Sucursales\\README.md",
+              "RelativeToolTip": "IntegraOne.Application\\Features\\Sucursales\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-12-02T06:19:07.841Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Application\\Features\\RRHH\\README.md",
+              "RelativeDocumentMoniker": "IntegraOne.Application\\Features\\RRHH\\README.md",
+              "ToolTip": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Application\\Features\\RRHH\\README.md",
+              "RelativeToolTip": "IntegraOne.Application\\Features\\RRHH\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-12-02T06:19:06.157Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Application\\Features\\Contabilidad\\README.md",
+              "RelativeDocumentMoniker": "IntegraOne.Application\\Features\\Contabilidad\\README.md",
+              "ToolTip": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Application\\Features\\Contabilidad\\README.md",
+              "RelativeToolTip": "IntegraOne.Application\\Features\\Contabilidad\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-12-02T06:19:04.305Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Application\\Features\\Compras\\README.md",
+              "RelativeDocumentMoniker": "IntegraOne.Application\\Features\\Compras\\README.md",
+              "ToolTip": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Application\\Features\\Compras\\README.md",
+              "RelativeToolTip": "IntegraOne.Application\\Features\\Compras\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-12-02T06:19:02.684Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Application\\Features\\Inventario\\README.md",
+              "RelativeDocumentMoniker": "IntegraOne.Application\\Features\\Inventario\\README.md",
+              "ToolTip": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Application\\Features\\Inventario\\README.md",
+              "RelativeToolTip": "IntegraOne.Application\\Features\\Inventario\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-12-02T06:19:00.942Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Application\\Features\\Ventas\\README.md",
+              "RelativeDocumentMoniker": "IntegraOne.Application\\Features\\Ventas\\README.md",
+              "ToolTip": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Application\\Features\\Ventas\\README.md",
+              "RelativeToolTip": "IntegraOne.Application\\Features\\Ventas\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-12-02T06:18:59.254Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Application\\Features\\README.md",
+              "RelativeDocumentMoniker": "IntegraOne.Application\\Features\\README.md",
+              "ToolTip": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Application\\Features\\README.md",
+              "RelativeToolTip": "IntegraOne.Application\\Features\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-12-02T06:18:57.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Application\\DTOs\\README.md",
+              "RelativeDocumentMoniker": "IntegraOne.Application\\DTOs\\README.md",
+              "ToolTip": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Application\\DTOs\\README.md",
+              "RelativeToolTip": "IntegraOne.Application\\DTOs\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-12-02T06:18:54.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Application\\Interfaces\\README.md",
+              "RelativeDocumentMoniker": "IntegraOne.Application\\Interfaces\\README.md",
+              "ToolTip": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Application\\Interfaces\\README.md",
+              "RelativeToolTip": "IntegraOne.Application\\Interfaces\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-12-02T06:18:53.143Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.API\\Mappings\\README.md",
+              "RelativeDocumentMoniker": "IntegraOne.API\\Mappings\\README.md",
+              "ToolTip": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.API\\Mappings\\README.md",
+              "RelativeToolTip": "IntegraOne.API\\Mappings\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-12-02T06:18:51.121Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.API\\Filters\\README.md",
+              "RelativeDocumentMoniker": "IntegraOne.API\\Filters\\README.md",
+              "ToolTip": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.API\\Filters\\README.md",
+              "RelativeToolTip": "IntegraOne.API\\Filters\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-12-02T06:18:49.059Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.API\\Extensions\\README.md",
+              "RelativeDocumentMoniker": "IntegraOne.API\\Extensions\\README.md",
+              "ToolTip": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.API\\Extensions\\README.md",
+              "RelativeToolTip": "IntegraOne.API\\Extensions\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-12-02T06:18:46.993Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.API\\Middlewares\\README.md",
+              "RelativeDocumentMoniker": "IntegraOne.API\\Middlewares\\README.md",
+              "ToolTip": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.API\\Middlewares\\README.md",
+              "RelativeToolTip": "IntegraOne.API\\Middlewares\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-12-02T06:18:45.333Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.API\\Controllers\\README.md",
+              "RelativeDocumentMoniker": "IntegraOne.API\\Controllers\\README.md",
+              "ToolTip": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.API\\Controllers\\README.md",
+              "RelativeToolTip": "IntegraOne.API\\Controllers\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-12-02T06:18:42.134Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CompanyService.cs",
+              "DocumentMoniker": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Infrastructure\\Services\\CompanyService.cs",
+              "RelativeDocumentMoniker": "IntegraOne.Infrastructure\\Services\\CompanyService.cs",
+              "ToolTip": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Infrastructure\\Services\\CompanyService.cs",
+              "RelativeToolTip": "IntegraOne.Infrastructure\\Services\\CompanyService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T06:08:02.638Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CompaniesController.cs",
+              "DocumentMoniker": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Backend\\Controllers\\CompaniesController.cs",
+              "RelativeDocumentMoniker": "IntegraOne.Backend\\Controllers\\CompaniesController.cs",
+              "ToolTip": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Backend\\Controllers\\CompaniesController.cs",
+              "RelativeToolTip": "IntegraOne.Backend\\Controllers\\CompaniesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T06:07:36.03Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Backend\\Program.cs",
+              "RelativeDocumentMoniker": "IntegraOne.Backend\\Program.cs",
+              "ToolTip": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Backend\\Program.cs",
+              "RelativeToolTip": "IntegraOne.Backend\\Program.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAIBJwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T06:07:29.554Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IntegraOne.Application",
+              "DocumentMoniker": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Application\\IntegraOne.Application.csproj",
+              "RelativeDocumentMoniker": "IntegraOne.Application\\IntegraOne.Application.csproj",
+              "ToolTip": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Application\\IntegraOne.Application.csproj",
+              "RelativeToolTip": "IntegraOne.Application\\IntegraOne.Application.csproj",
+              "ViewState": "AgIAAA0AAAAAAAAAAABBwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-02T06:04:39.808Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Tests\\Class1.cs",
+              "RelativeDocumentMoniker": "IntegraOne.Tests\\Class1.cs",
+              "ToolTip": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Tests\\Class1.cs",
+              "RelativeToolTip": "IntegraOne.Tests\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T05:47:23.669Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Shared\\Class1.cs",
+              "RelativeDocumentMoniker": "IntegraOne.Shared\\Class1.cs",
+              "ToolTip": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Shared\\Class1.cs",
+              "RelativeToolTip": "IntegraOne.Shared\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T05:47:13.121Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Infrastructure\\Class1.cs",
+              "RelativeDocumentMoniker": "IntegraOne.Infrastructure\\Class1.cs",
+              "ToolTip": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Infrastructure\\Class1.cs",
+              "RelativeToolTip": "IntegraOne.Infrastructure\\Class1.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAEBVwAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T05:46:59.028Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Domain\\Class1.cs",
+              "RelativeDocumentMoniker": "IntegraOne.Domain\\Class1.cs",
+              "ToolTip": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Domain\\Class1.cs",
+              "RelativeToolTip": "IntegraOne.Domain\\Class1.cs",
+              "ViewState": "AgIAAK8AAAAAAAAAAABBwLAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T05:46:42.831Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Application\\Class1.cs",
+              "RelativeDocumentMoniker": "IntegraOne.Application\\Class1.cs",
+              "ToolTip": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Application\\Class1.cs",
+              "RelativeToolTip": "IntegraOne.Application\\Class1.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAQwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T05:45:33.356Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

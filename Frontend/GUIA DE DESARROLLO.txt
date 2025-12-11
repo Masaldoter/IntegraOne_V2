@@ -1,0 +1,26 @@
+FASE 5: Frontend (Semana 10-12)
+
+Objetivo: construir la interfaz de usuario.
+
+🔧 Actividades:
+
+Crear plantilla base del dashboard.
+
+Implementar módulos visuales: usuarios, productos, ventas.
+
+Conectar con API REST (con Axios o Fetch).
+
+Crear CRUDs dinámicos y modales (AJAX).
+
+Añadir login con JWT.
+
+🧰 Herramientas:
+
+React + Vite + TailwindCSS (recomendado)
+o JSP + AdminLTE 3 si prefieres server-side.
+
+📦 Entregables:
+
+Frontend conectado al backend.
+
+Dashboard funcional con 1 o 2 módulos.

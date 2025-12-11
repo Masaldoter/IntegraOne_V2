@@ -1,0 +1,7 @@
+{
+  "IntegraOne.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\IntegraOne_V2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Backend",
+  "IntegraOne.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\IntegraOne_V2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Application",
+  "IntegraOne.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\IntegraOne_V2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Domain",
+  "IntegraOne.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\IntegraOne_V2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Infrastructure",
+  "IntegraOne.Shared, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\aldoy\\Desktop\\IntegraOne2\\IntegraOne_V2\\Backend IntegraOne\\IntegraOne.Backend\\IntegraOne.Shared"
+}
